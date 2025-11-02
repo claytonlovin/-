@@ -1,0 +1,11 @@
+1. INSTALAR O VAGRANT
+
+
+2. CONFIGURAR A REDE 
+
+- Colcoar o endereço como variaveis de ambiente do sistema 
+
+C:\Program Files\Oracle\VirtualBox>
+
+-  VBoxManage hostonlyif create
+- VBoxManage hostonlyif ipconfig "VirtualBox Host-Only Ethernet Adapter #2" --ip 192.168.200.1 --netmask 255.255.255.0
